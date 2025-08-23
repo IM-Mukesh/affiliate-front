@@ -10,6 +10,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import Link from "next/link";
 
 const categories = [
   "Electronics",
@@ -36,14 +37,14 @@ export function Navbar() {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-4">
-            <a href="/" className="flex items-center space-x-2">
+            <Link href="/" className="flex items-center space-x-2">
               <div className="h-8 w-8 rounded-lg bg-primary flex items-center justify-center">
                 <span className="text-primary-foreground font-bold text-lg">
                   B
                 </span>
               </div>
               <span className="font-bold text-xl text-foreground">Beast11</span>
-            </a>
+            </Link>
           </div>
 
           {/* Desktop Navigation */}
@@ -59,13 +60,14 @@ export function Navbar() {
               <DropdownMenuContent align="start" className="w-48">
                 {categories.map((category) => (
                   <DropdownMenuItem key={category} asChild>
-                    <a
+                    <Link
                       href={`/category/${category
                         .toLowerCase()
                         .replace(/\s+/g, "-")}`}
+                      className="cursor-pointer"
                     >
                       {category}
-                    </a>
+                    </Link>
                   </DropdownMenuItem>
                 ))}
               </DropdownMenuContent>
@@ -109,15 +111,16 @@ export function Navbar() {
               </h3>
               <div className="grid grid-cols-2 gap-2">
                 {categories.map((category) => (
-                  <a
+                  <Link
                     key={category}
                     href={`/category/${category
                       .toLowerCase()
                       .replace(/\s+/g, "-")}`}
                     className="text-sm py-2 px-3 rounded-md hover:bg-muted transition-colors"
+                    onClick={() => setIsMenuOpen(false)}
                   >
                     {category}
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
