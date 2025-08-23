@@ -84,6 +84,18 @@ const featuredProducts = [
     category: "Decorations",
     affiliate_link: "https://amzn.to/47bhDWT",
   },
+  {
+    id: 5,
+    title:
+      "Drone with Camera for Adults, HD FPV Drones with Upgrade Altitude Hold, One-Key Take Off/Landing, Voice Control, Headless Mode, 2 Batteries, Toys Gifts for Teen Boys Girls, Beginner",
+    price: "₹7438.78",
+    originalPrice: "₹12542.77",
+    image: "https://m.media-amazon.com/images/I/71rS07mCvtL._AC_SL1500_.jpg",
+    rating: 4.5,
+    reviews: 743,
+    category: "Electronics",
+    affiliate_link: "https://amzn.to/4nhkfrd",
+  },
 ];
 
 export default function HomePage() {
