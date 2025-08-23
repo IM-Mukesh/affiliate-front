@@ -96,6 +96,18 @@ const featuredProducts = [
     category: "Electronics",
     affiliate_link: "https://amzn.to/4nhkfrd",
   },
+  {
+    id: 6,
+    title:
+      "TIED RIBBONS Decorative Abstract Thinker Men Statue Set Of 3 Modern Art Showpiece Sculpture(Fantasy,Gold,13CmX6Cm) Decoration Items For Home Decor Living Room Bedroom Bookshelf Table Office-Resin",
+    price: "₹598",
+    originalPrice: " ₹1899",
+    image: "https://m.media-amazon.com/images/I/71ZFN-0b1WL._SL1500_.jpg",
+    rating: 4.5,
+    reviews: 743,
+    category: "Home decor",
+    affiliate_link: "https://amzn.to/47H3d0O",
+  },
 ];
 
 export default function HomePage() {
