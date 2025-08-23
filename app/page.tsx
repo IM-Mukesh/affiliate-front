@@ -108,6 +108,18 @@ const featuredProducts = [
     category: "Home decor",
     affiliate_link: "https://amzn.to/47H3d0O",
   },
+  {
+    id: 7,
+    title:
+      "TIED RIBBONS Valentine Gift for Girlfriend Boyfriend Husband Wife Girls Boys Birthday Wedding Anniversary Romantic Boat Couple Showpiece for Home Decor Living Room Table,23 Cm,5 Cm,Gold",
+    price: " ₹599",
+    originalPrice: " ₹1699",
+    image: "https://m.media-amazon.com/images/I/81ufRcPVFtL._SL1500_.jpg",
+    rating: 4.5,
+    reviews: 743,
+    category: "Home decor",
+    affiliate_link: "https://amzn.to/3UHNveo",
+  },
 ];
 
 export default function HomePage() {
