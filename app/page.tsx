@@ -46,7 +46,7 @@ const featuredProducts = [
     rating: 4.8,
     reviews: 2341,
     category: "Home Decor",
-    affiliate_link: "https://amzn.to/3Hoif12",
+    affiliate_link: "https://amzn.to/3VfYCva",
   },
   {
     id: 2,
@@ -58,7 +58,7 @@ const featuredProducts = [
     rating: 4.6,
     reviews: 1876,
     category: "Decoration",
-    affiliate_link: "https://amzn.to/3HPO035",
+    affiliate_link: "https://amzn.to/4motTYM",
   },
   {
     id: 3,
@@ -70,7 +70,7 @@ const featuredProducts = [
     rating: 4.7,
     reviews: 956,
     category: "Home",
-    affiliate_link: "https://amzn.to/3HoitVW",
+    affiliate_link: "https://amzn.to/47tlrmH",
   },
   {
     id: 4,
@@ -82,7 +82,7 @@ const featuredProducts = [
     rating: 4.5,
     reviews: 743,
     category: "Decorations",
-    affiliate_link: "https://amzn.to/3HNRTFF",
+    affiliate_link: "https://amzn.to/47bhDWT",
   },
 ];
 
